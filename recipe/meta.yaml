@@ -90,6 +90,7 @@ test:
     - setuptools-scm   # required indirectly by pytest-forked
   source_files:
     - conftest.py
+    - docs  # tests check documented setting defaults
     - pyproject.toml
     - scrapy
     - tests
